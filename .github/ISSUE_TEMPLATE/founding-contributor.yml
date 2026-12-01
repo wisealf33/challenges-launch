@@ -1,0 +1,32 @@
+name: Founding contributor application
+description: Tell Challenges what you would like to help with.
+title: "Contributor application: "
+body:
+  - type: markdown
+    attributes:
+      value: This is a public application. Please leave out contact details, private information, and wallet addresses. We can reply here.
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: What would you like to help with?
+      options:
+        - Playtest an early game
+        - Create games, challenges, or shows
+        - Shape how the community works
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: first-step
+    attributes:
+      label: What could you do first?
+      description: Share one idea, one relevant skill, or one small contribution you would like to make.
+    validations:
+      required: true
+  - type: checkboxes
+    id: visibility
+    attributes:
+      label: Visibility
+      options:
+        - label: I understand that this application will be public.
+          required: true
