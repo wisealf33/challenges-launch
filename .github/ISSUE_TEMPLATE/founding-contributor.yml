@@ -10,7 +10,7 @@ body:
     attributes:
       label: What would you like to help with?
       options:
-        - Playtest an early game
+        - Join a live game session
         - Create games, challenges, or shows
         - Shape how the community works
         - Something else
